@@ -47,8 +47,8 @@ A professional, AI-powered clinic front-desk management system built with React,
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
-cd clinic-frontdesk-agent
+git clone https://github.com/Manav373/AWS-.git
+cd AWS-
 
 # Install dependencies
 npm install
